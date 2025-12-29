@@ -1,0 +1,20 @@
+EESchema-LIBRARY Version 2.4
+#encoding utf-8
+#
+# FOD852
+#
+DEF FOD852 U 0 1 Y Y 1 F N
+F0 "U" 0 -250 47 H V C CNN
+F1 "FOD852" 0 250 47 H V C CNN
+F2 "" 0 0 47 H I C CNN
+F3 "" 0 0 47 H I C CNN
+DRAW
+S -400 200 400 -200 0 1 0 f
+X Anode 1 -500 100 100 R 50 50 1 1 I
+X Kathode 2 -500 -100 100 R 50 50 1 1 P
+X Emitter 3 500 -100 100 L 50 50 1 1 P
+X Collector 4 500 100 100 L 50 50 1 1 I
+ENDDRAW
+ENDDEF
+#
+#End Library

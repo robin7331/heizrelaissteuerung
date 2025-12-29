@@ -1,0 +1,4 @@
+(sym_lib_table
+  (lib (name "MyLibrary")(type "Legacy")(uri "/Users/robin/Documents/Private/YouTube Temp/Heizrelaissteuerung/Kicad/Heizrelaissteuerung/MyLibrary.lib")(options "")(descr ""))
+  (lib (name "Heizrelaissteuerung-rescue")(type "Legacy")(uri "${KIPRJMOD}/Heizrelaissteuerung-rescue.lib")(options "")(descr ""))
+)
